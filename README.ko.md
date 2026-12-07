@@ -12,9 +12,9 @@ Launch Board는 Mac에서 `launchd` 서비스를 조회하고 관리하는 Swift
 
 ## 실행 환경
 
-Apple Silicon Mac과 macOS 26 이상을 대상으로 합니다. 이번 프리릴리스의 배포 검사는 macOS 27에서 진행했습니다. macOS 26 신규 설치는 아직 검증하지 않았습니다.
+Apple Silicon Mac의 macOS 27을 공식 지원합니다. 배포 ZIP은 macOS 27.2.1에서 검증했습니다.
 
-[Releases](https://github.com/duck-juice/launch-board/releases)에서 ZIP을 내려받아 Finder에서 풀고 `Launch Board.app`을 응용 프로그램 폴더에 옮긴 뒤 실행합니다. 사이드바의 **전체 서비스**를 열거나 **내 서비스**의 우클릭 메뉴에서 **새 서비스 찾기…**를 선택합니다. 수집기와 로그인 시 실행은 **설정…**에서 각각 켤 수 있습니다.
+[최신 릴리스](https://github.com/duck-juice/launch-board/releases/latest)에서 ZIP을 내려받아 Finder에서 풀고 `Launch Board.app`을 응용 프로그램 폴더에 옮긴 뒤 실행합니다. 사이드바의 **전체 서비스**를 열거나 **내 서비스**의 우클릭 메뉴에서 **새 서비스 찾기…**를 선택합니다. 수집기와 로그인 시 실행은 **설정…**에서 각각 켤 수 있습니다.
 
 ## 소스에서 빌드
 

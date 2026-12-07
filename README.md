@@ -12,9 +12,9 @@ Launch Board is a native macOS app for monitoring and managing `launchd` jobs. S
 
 ## Requirements
 
-Launch Board targets Apple Silicon Macs running macOS 26 or later. This preview's distribution checks were run on macOS 27. Fresh installation on macOS 26 remains unverified.
+Launch Board supports Apple Silicon Macs running macOS 27. The release ZIP was verified on macOS 27.2.1.
 
-Download the ZIP from [Releases](https://github.com/duck-juice/launch-board/releases), open it in Finder, and move `Launch Board.app` to Applications before launching it.
+Download the ZIP from the [latest release](https://github.com/duck-juice/launch-board/releases/latest), open it in Finder, and move `Launch Board.app` to Applications before launching it.
 
 The app interface is currently in Korean. Open **전체 서비스** (All Services) in the sidebar or choose **새 서비스 찾기…** (Find New Services) from the **내 서비스** (My Services) contextual menu. The collector and launch-at-login options can be enabled separately in **설정…** (Settings).
 
