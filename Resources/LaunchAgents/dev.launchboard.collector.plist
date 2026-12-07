@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Per-user collector registered by the app with SMAppService.agent(plistName:). Not installed by any script.
+     GUI (Aqua) sessions only: an SSH login never starts a second collector. No log paths: output is not persisted. -->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>dev.launchboard.collector</string>
+	<key>BundleProgram</key>
+	<string>Contents/Helpers/launchboard-collector</string>
+	<key>AssociatedBundleIdentifiers</key>
+	<array>
+		<string>dev.launchboard.app</string>
+	</array>
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<dict>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>ThrottleInterval</key>
+	<integer>30</integer>
+	<key>ProcessType</key>
+	<string>Standard</string>
+</dict>
+</plist>

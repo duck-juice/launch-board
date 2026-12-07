@@ -1,0 +1,39 @@
+# Build artifacts
+.DS_Store
+.build/
+DerivedData/
+build/
+dist/
+node_modules/
+target/
+# Working records: kept in the main working folder only, not in Git
+/CONTEXT.md
+/CONTEXT.archive.md
+/CONTEXT-archive.md
+/DECISIONS.md
+/SESSION_LOG.md
+/SESSION_LOG.archive.md
+# Local configuration and observations
+local/
+/.playwright-mcp/
+/docs/design/
+/docs/operations/
+/docs/plans/
+/docs/reviews/
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+# Signing material
+*.p12
+*.p8
+*.key
+*.mobileprovision
+xcuserdata/
+
+# Xcode-generated local Swift package workspace
+.swiftpm/
